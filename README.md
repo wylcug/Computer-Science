@@ -1,3 +1,3 @@
 # Computer-Science
 basic knowledge pratice
-main change
+main change --amend
